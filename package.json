@@ -1,0 +1,51 @@
+{
+  "name": "amd-paper-trader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first PWA for daily paper trading using the AMD (Accumulation -> Manipulation -> Distribution) session strategy with live free market data.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:coverage": "vitest run tests/unit --coverage",
+    "test:api": "vitest run tests/api",
+    "test:live": "tsx scripts/live-smoke.ts",
+    "test:e2e": "playwright test",
+    "backtest": "tsx scripts/run-backtest.ts",
+    "verify": "npm run lint && npm run typecheck && npm run test && npm run test:api && npm run build"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "decimal.js": "^10.4.3",
+    "idb": "^8.0.1",
+    "lightweight-charts": "^4.2.1",
+    "lucide-react": "^0.468.0",
+    "next": "^14.2.21",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "rss-parser": "^3.13.0",
+    "tailwind-merge": "^2.5.5",
+    "zod": "^3.24.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "@vitest/coverage-v8": "^2.1.8",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.21",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
+
