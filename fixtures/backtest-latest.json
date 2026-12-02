@@ -1,0 +1,47 @@
+[
+  {
+    "instrumentId": "BTCUSDT",
+    "symbol": "BTC/USDT",
+    "daysAnalyzed": 46,
+    "setupsTriggered": 6,
+    "winRatePct": 33.33,
+    "avgR": -0.01,
+    "expectancyCoins": -21.43,
+    "profitFactor": 0.97,
+    "maxDrawdownPct": 2.97,
+    "netPnlCoins": -128.59,
+    "sampleSizeWarning": true,
+    "source": "Binance Vision",
+    "candlesCount": 4320
+  },
+  {
+    "instrumentId": "EURUSD",
+    "symbol": "EUR/USD",
+    "daysAnalyzed": 45,
+    "setupsTriggered": 7,
+    "winRatePct": 71.43,
+    "avgR": 0.19,
+    "expectancyCoins": 191.14,
+    "profitFactor": 1.67,
+    "maxDrawdownPct": 1.99,
+    "netPnlCoins": 1337.95,
+    "sampleSizeWarning": true,
+    "source": "Yahoo Finance (EURUSD=X)",
+    "candlesCount": 4185
+  },
+  {
+    "instrumentId": "XAUUSD",
+    "symbol": "XAU/USD",
+    "daysAnalyzed": 38,
+    "setupsTriggered": 9,
+    "winRatePct": 44.44,
+    "avgR": -0.12,
+    "expectancyCoins": -128.52,
+    "profitFactor": 0.77,
+    "maxDrawdownPct": 3.59,
+    "netPnlCoins": -1156.71,
+    "sampleSizeWarning": true,
+    "source": "Yahoo Finance (GC=F)",
+    "candlesCount": 3295
+  }
+]
