@@ -39,4 +39,18 @@ No parameters were tuned to improve results. Every backtest shows `< 30` trades 
 ---
 
 ## 4. Production Deployment Verification
-Pending deployment verification (will be populated immediately after `npx vercel --prod`).
+- **Live URL**: `https://amd-paper-trader.vercel.app`
+- **HTTP & Asset Checks**:
+  - `/` → `HTTP 200`
+  - `/manifest.webmanifest` → `HTTP 200` (`display: standalone`, 192/512 icons)
+  - `/sw.js` → `HTTP 200`
+  - `/api/health` → `HTTP 200` (`binance`, `yahoo`, `open-er-api`, `bybit`, `kraken`, `frankfurter` `OK`; `twelvedata` `UNCONFIGURED`)
+  - `/api/candles?symbol=BTCUSDT&interval=5m` → `HTTP 200` (`Binance Vision`, 1,440 candles)
+  - `/api/candles?symbol=EURUSD&interval=5m` → `HTTP 200` (`Yahoo Finance (EURUSD=X)`)
+  - `/api/candles?symbol=XAUUSD&interval=5m` → `HTTP 200` (`Yahoo Finance (GC=F)`, 708 candles)
+  - `/api/fx` → `HTTP 200` (`open.er-api.com`, `₹92.59`)
+  - `/api/news?symbol=BTCUSDT` → `HTTP 200` (12 headlines)
+  - `/api/calendar` → `HTTP 200` (107 events from ForexFactory)
+  - `/api/sentiment` → `HTTP 200` (Fear & Greed Index = `12`)
+- **Production Playwright E2E (`PLAYWRIGHT_BASE_URL=https://amd-paper-trader.vercel.app npm run test:e2e`)**: **8/8 passed** (4 desktop + 4 mobile in 18.5s)
+- **Screenshots**: `docs/screenshots/desktop-dashboard.png`, `docs/screenshots/mobile-dashboard.png`
